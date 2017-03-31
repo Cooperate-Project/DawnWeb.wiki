@@ -3,19 +3,19 @@
 ## Original plugins
 
 * org.eclipse.emf.cdo.dawn.web
- * Servlets and business logic to query diagrams and initiate the rendering
+  * Servlets and business logic to query diagrams and initiate the rendering
 * org.eclipse.emf.cdo.dawn.web.js.draw2d
- * Basic common rendering logic for dawn
+  * Basic common rendering logic for dawn
 * org.eclipse.emf.cdo.dawn.examples.acore.diagram.dawn.web
- * Rendering scripts and figures for Acore diagrams
- * Fragment for `org.eclipse.emf.cdo.dawn.web.js.draw2d`
+  * Rendering scripts and figures for Acore diagrams
+  * Fragment for `org.eclipse.emf.cdo.dawn.web.js.draw2d`
 * de.cooperateproject.dawnweb.figures.papyrus.clazz
- * Rendering scripts and figures for Papyrus class diagrams
- * Fragment for `org.eclipse.emf.cdo.dawn.web.js.draw2d`
+  * Rendering scripts and figures for Papyrus class diagrams
+  * Fragment for `org.eclipse.emf.cdo.dawn.web.js.draw2d`
 
 ## Third party wrappers
 * org.draw2d
- * GPL, has to be bought
- * javascript files not included in this repository
+  * GPL, has to be bought
+  * javascript files not included in this repository
 * org.prototypejs
- * MIT
+  * MIT
