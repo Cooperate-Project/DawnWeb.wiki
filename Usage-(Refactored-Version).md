@@ -1,0 +1,1 @@
+This page explains the installation and usage of the new, refactored version of the Dawn Web Project. The project is divided into backend / rest packages and frontend packages. If you also want to use the graphical editor, please also have a look at the [DawnWeb-Draw2d](https://github.com/Cooperate-Project/DawnWeb-Draw2d) project.
