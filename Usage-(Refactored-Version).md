@@ -13,7 +13,7 @@ This page explains the installation and usage of the new, refactored version of 
    The frontend project does currently use static relative links.
 5. _Optional_: Use bower to **update** third party libraries. This is optional because they are already included in the DawnWeb-Draw2d project.
 6. **Import** all projects into your Eclipse workspace
-   - Use the provided target platform in the DawnWeb-Rest project
+   - Use the provided target platform in the DawnWeb-Rest project. You might need to update the eclipse home variable.
 7. **Configure** DawnWeb
    - Adjust the parameters in [DawnServerConfig](https://github.com/Cooperate-Project/DawnWeb/blob/master/bundles/de.cooperateproject.cdo.dawn.rest/src/de/cooperateproject/cdo/dawn/session/DawnServerConfig.java) according to your CDO server
 8. Start DawnWeb
