@@ -9,6 +9,7 @@ This page explains the installation and usage of the new, refactored version of 
       - Workspace Folder
          - DawnWeb
          - DawnWeb-Draw2d
+
    The frontend project does currently use static relative links.
 5. _Optional_: Use bower to **update** third party libraries. This is optional because they are already included in the DawnWeb-Draw2d project.
 6. **Import** all projects into your Eclipse workspace
