@@ -17,3 +17,15 @@ This page explains the installation and usage of the new, refactored version of 
    - Adjust the parameters in [DawnServerConfig](https://github.com/Cooperate-Project/DawnWeb/blob/master/bundles/de.cooperateproject.cdo.dawn.rest/src/de/cooperateproject/cdo/dawn/session/DawnServerConfig.java) according to your CDO server
 8. Start DawnWeb
    - Use the existing Eclipse Launcher configuration
+
+## Working with Diagrams
+1. **Create** a diagram on the CDO server
+   - Follow the instructions of [this](https://www.youtube.com/watch?v=iU21I4-ZxiQ) screencast on how to configure the CDO repository and add a new Papyrus Diagram
+   - _**Important**_: DawnWeb does only recognize Models (Papyrus Diagrams) in Projects (folders). So just create a folder first.
+   - Create a class diagram
+   - Do NOT create multiple diagrams in a single Papyrus modeling file because DawnWeb will always select the first diagram only
+2. **Open** the DawnWeb Front End
+   - You can start by simple open up the [Overview Site](https://github.com/Cooperate-Project/DawnWeb/blob/master/bundles/de.cooperateproject.cdo.dawn.frontend/web_content/index.html) in your browser.
+   - If you did change any configs or the folder structure, adjust the parameters in the [config file](https://github.com/Cooperate-Project/DawnWeb/blob/master/bundles/de.cooperateproject.cdo.dawn.frontend.lib/web_content/api/consts.js) 
+
+And that's it. Now the connection status should be green and you can start by browsing the projects and models and the cdo server.
